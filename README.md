@@ -24,20 +24,7 @@ The demo prints JSON with each branch's final state, node counts, common ancesto
 
 ## Workflow
 
-```mermaid
-flowchart TD
-    Title[Document title] --> Audience[Ask for audience]
-    Audience --> A[Checkpoint 3]
-    A --> Draft[Draft student heading]
-    A -->|Fork with teachers| Revised[Draft teacher heading]
-    Draft --> B[Checkpoint 4]
-    B --> Approve[Request approval]
-    B -->|Fork with review note| Decline[Request fresh approval]
-    Revised --> Confirm[Request fresh approval]
-    Approve -->|Yes| Preview[Student preview]
-    Confirm -->|Yes| Alternate[Teacher preview]
-    Decline -->|No| Archive[Archive student draft]
-```
+![A document-review workflow forks at the audience checkpoint and again at the approval checkpoint.](docs/architecture.svg)
 
 Each row records a thread, branch, consecutive ID, parent, producers, JSON state, next node, possible pending input and the node invoked at this step. Parent IDs must refer to earlier checkpoints in the same thread. This prevents cycles. The runtime validates node names and the graph version when opening a file. Historical state reads return independent copies.
 

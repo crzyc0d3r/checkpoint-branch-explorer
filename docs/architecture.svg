@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="756" viewBox="0 0 960 756" role="img" aria-labelledby="title description">
+  <title id="title">A document-review workflow forks at the audience checkpoint and again at the approval checkpoint.</title>
+  <desc id="description">At checkpoint 3, keep the student audience or fork the workflow for teachers. The student draft can be approved for preview or forked at checkpoint 4 and archived with a review note. The teacher draft needs a new approval before preview.</desc>
+  <defs>
+    <style>
+      svg { --bg:#f8fafc; --frame:#cbd8e6; --fg:#152d48; --sub:#3b536b; --line:#59708b; --card:#fff; --end:#152d48; --on:#fff }
+      .green {color:#00786d} .blue {color:#2a5bc0} .amber {color:#b64d18} .violet {color:#6b51b8}
+      .neutral {color:var(--line)} .ink {color:var(--end)}
+      .page {fill:var(--bg)} .outline {stroke:var(--frame);stroke-width:2}
+      .line,.glyph {fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:3}
+      .return {stroke-dasharray:7 7}
+      .box {fill:var(--card);stroke:currentColor;stroke-opacity:.48;stroke-width:1.8}
+      .well {fill:currentColor;fill-opacity:.1}
+      text {font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;text-anchor:middle;font-weight:650;fill:var(--fg)}
+      .main,.title,.mini {letter-spacing:-.3px} .body {font-weight:400;fill:var(--sub)}
+      .tag,.mini {fill:currentColor} .ink .box {fill:var(--end);stroke:none}
+      .ink text {fill:var(--on)} .ink .well {fill:var(--on);fill-opacity:.13} .ink use {color:var(--on)}
+      @media (prefers-color-scheme:dark) {
+        svg {--bg:#101b2a; --frame:#334960; --fg:#f1f5fc; --sub:#c0cfe2; --line:#abbfd7; --card:#1a2b41; --end:#dceaff; --on:#10213a}
+        .green {color:#5ddccb} .blue {color:#94bbff} .amber {color:#ffaf7c} .violet {color:#c2affe}
+      }
+    </style>
+    <g id="doc" class="glyph"><path d="M10 4h19l9 9v31H10zM28 4v11h10M16 22h15M16 29h15M16 36h9"/></g>
+    <g id="branch" class="glyph"><circle cx="12" cy="8" r="5"/><circle cx="12" cy="40" r="5"/><circle cx="36" cy="8" r="5"/><path d="M12 13v22m24-22c0 21-24 3-24 22"/></g>
+    <g id="pen" class="glyph"><path d="M6 42l3-13L35 3l10 10-26 26-13 3ZM28 10l10 10M9 29l10 10M26 43h17"/></g>
+    <g id="check" class="glyph"><circle cx="24" cy="24" r="20"/><path d="m14 24 7 7 14-15"/></g>
+    <g id="note" class="glyph"><path d="M8 6h32v26H22L8 43ZM15 15h18M15 23h12"/></g>
+    <g id="eye" class="glyph"><path d="M2 24Q24-8 46 24 24 56 2 24Z"/><circle cx="24" cy="24" r="8"/></g>
+    <g id="file" class="glyph"><path d="M4 10h16l5 6h19v25H4ZM4 22h40M12 31h13"/></g>
+  </defs>
+  <rect class="page outline" x="1" y="1" width="958" height="754" rx="24"/>
+  <g class="neutral"><path d="M480 95V129" class="line"/><path d="M474 125h12l-6 10Z" fill="currentColor"/></g>
+  <g class="green"><path d="M480 227V236q0 10 -10 10H278q-10 0 -10 10V261" class="line"/><path d="M262 257h12l-6 10Z" fill="currentColor"/></g>
+  <g class="blue"><path d="M480 227V236q0 10 10 10H682q10 0 10 10V261" class="line"/><path d="M686 257h12l-6 10Z" fill="currentColor"/></g>
+  <g class="green"><path d="M268 383V392q0 10 -10 10H214q-10 0 -10 10V417" class="line"/><path d="M198 413h12l-6 10Z" fill="currentColor"/></g>
+  <g class="amber"><path d="M268 383V392q0 10 10 10H470q10 0 10 10V417" class="line"/><path d="M474 413h12l-6 10Z" fill="currentColor"/></g>
+  <g class="violet"><path d="M692 383V392q0 10 10 10H746q10 0 10 10V417" class="line"/><path d="M750 413h12l-6 10Z" fill="currentColor"/></g>
+  <g class="green"><path d="M204 581V615" class="line"/><path d="M198 611h12l-6 10Z" fill="currentColor"/></g>
+  <g class="amber"><path d="M480 581V615" class="line"/><path d="M474 611h12l-6 10Z" fill="currentColor"/></g>
+  <g class="violet"><path d="M756 581V615" class="line"/><path d="M750 611h12l-6 10Z" fill="currentColor"/></g>
+  <g class="ink"><rect class="box" x="162" y="26" width="636" height="68" rx="34"/><circle class="well" cx="208" cy="60" r="27"/><use xlink:href="#doc" transform="translate(191 43) scale(0.71)"/><text x="511" y="68" class="main" font-size="22.9" >Enter a document title and ask for the audience</text></g>
+  <g class="green"><rect class="box" x="95" y="138" width="770" height="88" rx="16"/><circle class="well" cx="141" cy="182" r="27"/><use xlink:href="#branch" transform="translate(124 165) scale(0.71)"/><text x="511" y="178" class="title" font-size="23" >Checkpoint 3</text><text x="511" y="204" class="body" font-size="19" >Keep the student audience or fork with teachers as the new audience.</text></g>
+  <g class="green"><rect class="box" x="72" y="270" width="392" height="112" rx="16"/><circle class="well" cx="118" cy="326" r="27"/><use xlink:href="#pen" transform="translate(101 309) scale(0.71)"/><text x="299" y="322" class="title" font-size="23" >Student heading</text><text x="299" y="348" class="body" font-size="19" >Save the draft at checkpoint 4.</text></g>
+  <g class="blue"><rect class="box" x="496" y="270" width="392" height="112" rx="16"/><circle class="well" cx="542" cy="326" r="27"/><use xlink:href="#pen" transform="translate(525 309) scale(0.71)"/><text x="723" y="310" class="title" font-size="23" >Teacher heading</text><text x="723" y="336" class="body" font-size="19" >Draft a new heading and request</text><text x="723" y="360" class="body" font-size="19" >a fresh approval.</text></g>
+  <g class="green"><rect class="box" x="75" y="426" width="258" height="154" rx="16"/><use xlink:href="#check" transform="translate(186 440) scale(0.75)"/><text x="204" y="507" class="mini" font-size="21" >Approve</text><text x="204" y="533" class="body" font-size="19" >Accept the existing</text><text x="204" y="557" class="body" font-size="19" >student draft.</text></g>
+  <g class="amber"><rect class="box" x="351" y="426" width="258" height="154" rx="16"/><use xlink:href="#note" transform="translate(462 440) scale(0.75)"/><text x="480" y="507" class="mini" font-size="21" >Review note</text><text x="480" y="533" class="body" font-size="19" >Fork at checkpoint 4</text><text x="480" y="557" class="body" font-size="19" >and decline the draft.</text></g>
+  <g class="violet"><rect class="box" x="627" y="426" width="258" height="154" rx="16"/><use xlink:href="#check" transform="translate(738 440) scale(0.75)"/><text x="756" y="507" class="mini" font-size="21" >Approve again</text><text x="756" y="533" class="body" font-size="19" >Accept the revised</text><text x="756" y="557" class="body" font-size="19" >teacher draft.</text></g>
+  <g class="green"><rect class="box" x="75" y="624" width="258" height="106" rx="16"/><use xlink:href="#eye" transform="translate(186 638) scale(0.75)"/><text x="204" y="705" class="mini" font-size="21" >Student preview</text></g>
+  <g class="amber"><rect class="box" x="351" y="624" width="258" height="106" rx="16"/><use xlink:href="#file" transform="translate(462 638) scale(0.75)"/><text x="480" y="705" class="mini" font-size="21" >Archive draft</text></g>
+  <g class="violet"><rect class="box" x="627" y="624" width="258" height="106" rx="16"/><use xlink:href="#eye" transform="translate(738 638) scale(0.75)"/><text x="756" y="705" class="mini" font-size="21" >Teacher preview</text></g>
+</svg>
